@@ -55,11 +55,11 @@ A collection of projects from my programming and engineering journey, from found
 
 ### Programming Foundations
 
-- Basic Calculator
+- [Basic Calculator](https://github.com/Kisna122/basic-calculator)
 - Notes App
 - Rock Paper Scissors
 
-> Project names are listed here as a portfolio overview. Repository links, screenshots and documentation will be added as the projects are uploaded.
+> Project names are listed here as a portfolio overview. Repository links, screenshots and documentation are added as the projects are uploaded.
 
 ## 🎯 My Goals
 
