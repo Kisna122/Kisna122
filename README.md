@@ -10,40 +10,63 @@
 
 - Pursuing B.Tech in Computer Engineering at Dr. D. Y. Patil College of Engineering & Innovation, Pune.
 - Completed my Diploma in Computer Engineering with 86.06%.
-- Interested in frontend development and artificial intelligence.
+- Interested in web development and artificial intelligence.
 - Building my programming, problem-solving and software development skills.
 
 ## 🛠️ Technical Skills
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ## 🌱 Currently Learning
 
-- Data Structures and Algorithms using C++
-- JavaScript and frontend development
+- Data Structures and Algorithms (DSA) using C++
+- Artificial Intelligence and Machine Learning
 - Git and GitHub
-- Fundamentals of artificial intelligence and machine learning
+- Full-Stack Web Development
+- Python for AI and ML
 
 ## 🚀 Projects
 
-### Jarvis — AI-Based Chat Assistant
-A collaborative diploma project exploring voice-based interaction, AI-generated responses and task automation.
+A collection of projects from my programming and engineering journey, from foundational exercises to larger applications.
 
-**Technologies:** Python, React, TypeScript and Gemini API.
+### Featured Projects
 
-### Personal Portfolio
-A planned website to showcase my education, technical skills and projects.
+| Project | Focus |
+| --- | --- |
+| **Jarvis – AI-Based Chat Assistant** | Collaborative diploma major project exploring voice interaction, AI responses and task automation using Python, React, TypeScript and Gemini API |
+| **BusGo – Bus Booking System** | Travel and bus ticket booking |
+| **Hand Gesture Control** | Gesture-based interaction |
+| **Snake Game Control** | Game interaction and control |
 
-Project repositories and demos will be linked here as they become available.
+### Application Development & Games
+
+| Project | Focus |
+| --- | --- |
+| Bank Management System | Banking operations and management |
+| Hotel Management System | Hotel management workflows |
+| Flappy Bird | Game development |
+| Pac-Man Master | Game development |
+
+### Programming Foundations
+
+- Basic Calculator
+- Notes App
+- Rock Paper Scissors
+
+> Project names are listed here as a portfolio overview. Repository links, screenshots and documentation will be added as the projects are uploaded.
 
 ## 🎯 My Goals
 
 - Build practical software projects and document them clearly.
 - Improve my problem-solving and development skills.
 - Learn to collaborate and contribute to open-source projects.
+- Build and publish my personal portfolio website.
 
 ## 🔗 Connect
 
