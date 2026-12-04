@@ -40,7 +40,7 @@ A collection of projects from my programming and engineering journey, from found
 | Project | Focus |
 | --- | --- |
 | **Jarvis – AI-Based Chat Assistant** | Collaborative diploma major project exploring voice interaction, AI responses and task automation using Python, React, TypeScript and Gemini API |
-| **BusGo – Bus Booking System** | Travel and bus ticket booking |
+| **[BusGo – Bus Booking System](https://github.com/Kisna122/busgo-booking-system)** | Travel and bus ticket booking |
 | **[Hand Gesture Control](https://github.com/Kisna122/hand-gesture-control)** | Gesture-based interaction |
 | **Snake Game Control** | Game interaction and control |
 
