@@ -49,7 +49,7 @@ A collection of projects from my programming and engineering journey, from found
 | Project | Focus |
 | --- | --- |
 | [Bank Management System](https://github.com/Kisna122/bank-management-system) | Banking operations and management |
-| Hotel Management System | Hotel management workflows |
+| [Hotel Management System](https://github.com/Kisna122/hotel-management-system) | Hotel management workflows |
 | [Flappy Bird](https://github.com/Kisna122/flappy-bird) | Game development |
 | Pac-Man Master | Game development |
 
