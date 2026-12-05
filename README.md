@@ -58,6 +58,7 @@ A collection of projects from my programming and engineering journey, from found
 - [Basic Calculator](https://github.com/Kisna122/basic-calculator)
 - Notes App
 - Rock Paper Scissors
+- [Login UI Collection](https://github.com/Kisna122/login-ui-collection) — interactive frontend form experiments
 
 > Project names are listed here as a portfolio overview. Repository links, screenshots and documentation are added as the projects are uploaded.
 
