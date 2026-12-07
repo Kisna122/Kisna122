@@ -37,6 +37,12 @@ A collection of projects from my programming and engineering journey, from found
 
 ### Featured Projects
 
+**[AlgoVision](https://github.com/Kisna122/AlgoVision)** · [Live demo](https://algovision-self.vercel.app)
+
+Interactive DSA learning platform with 29 topics, five programming languages, 145 quiz questions, step-by-step visualizations and browser-local learning progress. Built with HTML, CSS and JavaScript; deployed on Vercel. The project has 57 automated tests.
+
+[![AlgoVision homepage](https://raw.githubusercontent.com/Kisna122/AlgoVision/main/docs/screenshots/home-obsidian.webp)](https://algovision-self.vercel.app)
+
 | Project | Focus |
 | --- | --- |
 | **Jarvis – AI-Based Chat Assistant** | Collaborative diploma major project exploring voice interaction, AI responses and task automation using Python, React, TypeScript and Gemini API |
@@ -73,5 +79,6 @@ A collection of projects from my programming and engineering journey, from found
 ## 🔗 Connect
 
 - [GitHub](https://github.com/Kisna122)
+- [LinkedIn](https://www.linkedin.com/in/krishna-suresh-waghmare-a53202287/)
 
 <p align="center"><em>Always learning. Always building.</em></p>
