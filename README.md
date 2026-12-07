@@ -33,41 +33,43 @@
 
 ## 🚀 Projects
 
-A collection of projects from my programming and engineering journey, from foundational exercises to larger applications.
-
-### Featured Projects
-
-**[AlgoVision](https://github.com/Kisna122/AlgoVision)** · [Live demo](https://algovision-self.vercel.app)
-
-Interactive DSA learning platform with 29 topics, five programming languages, 145 quiz questions, step-by-step visualizations and browser-local learning progress. Built with HTML, CSS and JavaScript; deployed on Vercel. The project has 57 automated tests.
+### Featured project: AlgoVision
 
 [![AlgoVision homepage](https://raw.githubusercontent.com/Kisna122/AlgoVision/main/docs/screenshots/home-obsidian.webp)](https://algovision-self.vercel.app)
 
-| Project | Focus |
-| --- | --- |
-| **Jarvis – AI-Based Chat Assistant** | Collaborative diploma major project exploring voice interaction, AI responses and task automation using Python, React, TypeScript and Gemini API |
-| **[BusGo – Bus Booking System](https://github.com/Kisna122/busgo-booking-system)** | Travel and bus ticket booking |
-| **[Hand Gesture Control](https://github.com/Kisna122/hand-gesture-control)** | Gesture-based interaction |
-| **Snake Game Control** | Game interaction and control |
+**[AlgoVision](https://github.com/Kisna122/AlgoVision)** | **[Live Demo](https://algovision-self.vercel.app)**
 
-### Application Development & Games
+An interactive DSA learning platform featuring 29 topics across 10 categories, step-by-step algorithm visualizations, code examples in five languages, 145 quiz questions, six themes and browser-local learning progress.
 
-| Project | Focus |
-| --- | --- |
-| [Bank Management System](https://github.com/Kisna122/bank-management-system) | Banking operations and management |
-| [Hotel Management System](https://github.com/Kisna122/hotel-management-system) | Hotel management workflows |
-| [Flappy Bird](https://github.com/Kisna122/flappy-bird) | Game development |
-| Pac-Man Master | Game development |
+**Stack:** HTML, CSS, JavaScript · **Hosting:** Vercel · **Testing:** 57 automated tests
 
-### Programming Foundations
+### Applications & interactive projects
 
-- [Basic Calculator](https://github.com/Kisna122/basic-calculator)
-- Notes App
-- Rock Paper Scissors
-- [Login UI Collection](https://github.com/Kisna122/login-ui-collection) — interactive frontend form experiments
-- [CursorFX](https://github.com/Kisna122/cursorfx) — cursor-reactive glow effects
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Hand Gesture Drawing Board](https://github.com/Kisna122/hand-gesture-control) | Webcam-based air drawing and gesture-controlled tools | Python, OpenCV, MediaPipe, NumPy |
+| [BusGo](https://github.com/Kisna122/busgo-booking-system) | Educational bus booking simulation with seat selection and booking management | HTML, CSS, JavaScript, Tailwind CSS |
+| [The Royal Meridian](https://github.com/Kisna122/hotel-management-system) | Hotel reservation frontend with room filtering and booking history | HTML, CSS, JavaScript, Tailwind CSS |
+| [Bank Management System](https://github.com/Kisna122/bank-management-system) | Browser-local banking simulation with registration and demo transactions | HTML, CSS, JavaScript, Tailwind CSS |
 
-> Project names are listed here as a portfolio overview. Repository links, screenshots and documentation are added as the projects are uploaded.
+### Games
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Flappy Bird](https://github.com/Kisna122/flappy-bird) | Educational game recreation with Classic and Rage editions | Python, Pygame |
+| [Rock Paper Scissors](https://github.com/Kisna122/rock-paper-scissors) | Classic game project | — |
+
+### Frontend experiments & foundations
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [CursorFX](https://github.com/Kisna122/cursorfx) | Cursor-reactive glow buttons and pointer-driven gradients | HTML, CSS, JavaScript |
+| [Login UI Collection](https://github.com/Kisna122/login-ui-collection) | Animated login and registration interface experiments | HTML, CSS, JavaScript |
+| [Modern Calculator](https://github.com/Kisna122/basic-calculator) | Responsive calculator with keyboard controls and animated interface | HTML, CSS, JavaScript |
+
+*The booking, banking and login projects are educational demonstrations, not production services.*
+
+[Browse all repositories](https://github.com/Kisna122?tab=repositories)
 
 ## 🎯 My Goals
 
