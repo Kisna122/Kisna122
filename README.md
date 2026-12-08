@@ -10,6 +10,7 @@
 
 - Pursuing B.Tech in Computer Engineering at Dr. D. Y. Patil College of Engineering & Innovation, Pune.
 - Completed my Diploma in Computer Engineering with 86.06%.
+- Secured 9.40 SGPA in Semester III (my first semester in B.Tech).
 - Interested in web development and artificial intelligence.
 - Building my programming, problem-solving and software development skills.
 
