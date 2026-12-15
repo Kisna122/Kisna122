@@ -48,7 +48,7 @@ An interactive DSA learning platform featuring 29 topics across 10 categories, s
 
 | Project | Description | Technologies |
 | --- | --- | --- |
-| [VayuInk](https://github.com/Kisna122/AirCanvas) | Gesture-powered digital whiteboard with touchless drawing, adjustable smoothing and three canvas modes | Python, OpenCV, MediaPipe, NumPy, Pillow |
+| [VayuInk](https://github.com/Kisna122/VayuInk) | Gesture-powered digital whiteboard with touchless drawing, adjustable smoothing and three canvas modes | Python, OpenCV, MediaPipe, NumPy, Pillow |
 | [BusGo](https://github.com/Kisna122/busgo-booking-system) | Educational bus booking simulation with seat selection and booking management | HTML, CSS, JavaScript, Tailwind CSS |
 | [The Royal Meridian](https://github.com/Kisna122/hotel-management-system) | Hotel reservation frontend with room filtering and booking history | HTML, CSS, JavaScript, Tailwind CSS |
 | [Bank Management System](https://github.com/Kisna122/bank-management-system) | Browser-local banking simulation with registration and demo transactions | HTML, CSS, JavaScript, Tailwind CSS |
